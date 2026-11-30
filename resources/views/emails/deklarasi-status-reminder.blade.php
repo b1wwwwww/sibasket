@@ -20,9 +20,9 @@
     
     <p>Pilih salah satu:</p>
     <ul style="margin-left: 20px;">
-        <li><strong>✅ Hadir</strong> - Anda akan menghadiri latihan</li>
-        <li><strong>🤒 Sakit</strong> - Tidak bisa hadir karena sakit (sertakan alasan)</li>
-        <li><strong>📋 Izin</strong> - Tidak bisa hadir dengan alasan lain (sertakan alasan)</li>
+        <li><strong> Hadir</strong> - Anda akan menghadiri latihan</li>
+        <li><strong> Sakit</strong> - Tidak bisa hadir karena sakit (sertakan alasan)</li>
+        <li><strong> Izin</strong> - Tidak bisa hadir dengan alasan lain (sertakan alasan)</li>
     </ul>
     
     <div style="text-align: center; margin: 30px 0;">

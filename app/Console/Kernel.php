@@ -12,6 +12,12 @@ class Kernel extends ConsoleKernel
      */
     protected function schedule(Schedule $schedule): void
     {
+        // Auto-generate kegiatan rutin H-2 jam 00:00
+        $schedule->job(\App\Jobs\GenerateJadwalRutinJob::class)
+            ->dailyAt('00:00')
+            ->name('generate-rutin-h2')
+            ->withoutOverlapping();
+
         // Auto-update status kegiatan setiap 5 menit
         $schedule->job(\App\Jobs\UpdateKegiatanStatusJob::class)
             ->everyFiveMinutes()
